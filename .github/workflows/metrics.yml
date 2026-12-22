@@ -1,0 +1,33 @@
+name: Update GitHub Metrics
+
+on:
+  schedule:
+    # รันอัปเดตอัตโนมัติทุกวันเวลา 01:00 น. (เวลาไทย)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate GitHub Metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          user: tua2542
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: github-metrics.svg
+          template: classic
+          base: header, repositories, metadata
+          config_timezone: Asia/Bangkok
+          config_twemoji: yes
+          # แสดงปฏิทิน Contribution (นับรวม Private Commits)
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          # แสดงสัดส่วนภาษาแบบสรุปรวม (ไม่แสดงชื่อ Repo)
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
