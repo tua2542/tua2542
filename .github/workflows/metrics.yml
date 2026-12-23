@@ -23,11 +23,25 @@ jobs:
           base: header, repositories, metadata
           config_timezone: Asia/Bangkok
           config_twemoji: yes
-          # แสดงปฏิทิน Contribution (นับรวม Private Commits)
+          config_display: large
+          # ปฏิทิน Contribution แบบเต็มปี (นับรวม Private Commits)
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          # แสดงสัดส่วนภาษาแบบสรุปรวม (ไม่แสดงชื่อ Repo)
+          plugin_isocalendar_duration: full-year
+          # สัดส่วนภาษาแบบละเอียด (Top 10, ไม่แสดงชื่อ Repo, ตัดไฟล์ Notebook ออก)
           plugin_languages: yes
           plugin_languages_indepth: yes
           plugin_languages_sections: most-used
-          plugin_languages_limit: 8
+          plugin_languages_limit: 10
+          plugin_languages_ignored: jupyter notebook
+          # สถิติจำนวนบรรทัดโค้ด (Lines of code added/removed)
+          plugin_lines: yes
+          # พฤติกรรมการเขียนโค้ด (ช่วงเวลา/วันในสัปดาห์ — แบบสถิติรวม)
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          # สถิติสรุป PR & Issues
+          plugin_followup: yes
+          plugin_followup_sections: user
+          # เหรียญความสำเร็จ (Achievements)
+          plugin_achievements: yes
+          plugin_achievements_threshold: C

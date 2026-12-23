@@ -1,21 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="196" viewBox="0 0 600 196" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="604" viewBox="0 0 840 604" fill="none">
   <style>
-    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #70a5fd; }
-    .subtitle { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7882a0; }
-    .lang-name { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c0caf5; }
-    .lang-pct { font: 600 12px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #9aa5ce; }
+    .header { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7aa2f7; }
+    .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7882a0; }
+    .sec-title { font: 600 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c0caf5; }
+    .kpi-label { font: 600 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7882a0; letter-spacing: 0.6px; }
+    .kpi-val { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e0e8ff; }
+    .kpi-sub { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9aa5ce; }
+    .item-name { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c0caf5; }
+    .item-muted { font: 400 11px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #7882a0; }
+    .item-pct { font: 600 11.5px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a9b1d6; }
+    .bar-val { font: 600 10px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a9b1d6; }
+    .bar-yr { font: 500 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7882a0; }
+    .pill-text { font: 500 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c0caf5; }
+    .footer { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #565f89; }
   </style>
   <defs>
-    <clipPath id="bar-clip">
-      <rect x="24" y="66" width="552" height="10" rx="5" ry="5" />
+    <clipPath id="lang-bar-clip">
+      <rect x="24" y="192" width="792" height="12" rx="6" ry="6" />
+    </clipPath>
+    <clipPath id="priv-bar-clip">
+      <rect x="38" y="538" width="240" height="10" rx="5" ry="5" />
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="599" height="195" rx="10" fill="#1a1b27" stroke="#2f334d" />
-  <text x="24" y="34" class="title">Most Used Languages (All Repositories)</text>
-  <text x="576" y="34" class="subtitle" text-anchor="end">Updated 2026-12-23</text>
-  <text x="24" y="52" class="subtitle">Aggregated across public &amp; private engineering codebases</text>
-  <g clip-path="url(#bar-clip)">
-    <rect x="24.0" y="66" width="303.0" height="10" fill="#3178c6" /><rect x="327.0" y="66" width="181.1" height="10" fill="#7355dd" /><rect x="508.1" y="66" width="17.1" height="10" fill="#dea584" /><rect x="525.2" y="66" width="11.6" height="10" fill="#3572A5" /><rect x="536.8" y="66" width="9.4" height="10" fill="#e34c26" /><rect x="546.2" y="66" width="29.8" height="10" fill="#f1e05a" />
+
+  <!-- Main Card -->
+  <rect x="0.5" y="0.5" width="839" height="603" rx="12" fill="#1a1b27" stroke="#2f334d" />
+
+  <!-- Header -->
+  <text x="24" y="34" class="header">GitHub Engineering Metrics · @tua2542</text>
+  <text x="816" y="34" class="sub" text-anchor="end">Updated 2026-12-23 (ICT)</text>
+  <text x="24" y="52" class="sub">Comprehensive aggregate overview across 76 public &amp; private repositories · 27 programming languages</text>
+
+  <!-- 1. KPI Summary Cards -->
+  <rect x="24" y="66" width="186" height="74" rx="8" fill="#161722" stroke="#292e42" /><rect x="24" y="66" width="3.5" height="74" rx="2" fill="#7aa2f7" /><text x="38" y="86" class="kpi-label">EXPERIENCE</text><text x="38" y="111" class="kpi-val">8+ yrs</text><text x="38" y="128" class="kpi-sub">Joined Aug 2018</text><rect x="226" y="66" width="186" height="74" rx="8" fill="#161722" stroke="#292e42" /><rect x="226" y="66" width="3.5" height="74" rx="2" fill="#bb9af7" /><text x="240" y="86" class="kpi-label">REPOSITORIES</text><text x="240" y="111" class="kpi-val">76</text><text x="240" y="128" class="kpi-sub">45 Private · 31 Public</text><rect x="428" y="66" width="186" height="74" rx="8" fill="#161722" stroke="#292e42" /><rect x="428" y="66" width="3.5" height="74" rx="2" fill="#2ac3de" /><text x="442" y="86" class="kpi-label">CODEBASE FOOTPRINT</text><text x="442" y="111" class="kpi-val">1.22 GB</text><text x="442" y="128" class="kpi-sub">66.9 MB analyzed source</text><rect x="630" y="66" width="186" height="74" rx="8" fill="#161722" stroke="#292e42" /><rect x="630" y="66" width="3.5" height="74" rx="2" fill="#9ece6a" /><text x="644" y="86" class="kpi-label">CONTRIBUTIONS &amp; PRS</text><text x="644" y="111" class="kpi-val">499</text><text x="644" y="128" class="kpi-sub">43 PRs · 15 Stars · 3 Forks</text>
+
+  <!-- 2. Top 10 Languages by Code Volume -->
+  <text x="24" y="176" class="sec-title">Language Breakdown by Code Volume (Top 10 · Excl. Notebook JSON)</text>
+  <text x="816" y="176" class="sub" text-anchor="end">66.9 MB total source analyzed</text>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="24.0" y="192" width="435.2" height="12" fill="#3178c6" /><rect x="459.2" y="192" width="259.8" height="12" fill="#7355dd" /><rect x="719.0" y="192" width="24.3" height="12" fill="#dea584" /><rect x="743.3" y="192" width="16.9" height="12" fill="#3572A5" /><rect x="760.2" y="192" width="13.8" height="12" fill="#e34c26" /><rect x="774.0" y="192" width="13.7" height="12" fill="#f1e05a" /><rect x="787.6" y="192" width="11.3" height="12" fill="#663399" /><rect x="799.0" y="192" width="6.9" height="12" fill="#00B4AB" /><rect x="805.9" y="192" width="3.8" height="12" fill="#012456" /><rect x="809.7" y="192" width="6.3" height="12" fill="#b07219" />
   </g>
-  <circle cx="29" cy="100" r="5" fill="#3178c6" /><text x="42" y="104" class="lang-name">TypeScript</text><text x="269" y="104" class="lang-pct" text-anchor="end">54.9%</text><circle cx="309" cy="100" r="5" fill="#7355dd" /><text x="322" y="104" class="lang-name">C#</text><text x="549" y="104" class="lang-pct" text-anchor="end">32.8%</text><circle cx="29" cy="126" r="5" fill="#dea584" /><text x="42" y="130" class="lang-name">Rust</text><text x="269" y="130" class="lang-pct" text-anchor="end">3.1%</text><circle cx="309" cy="126" r="5" fill="#3572A5" /><text x="322" y="130" class="lang-name">Python</text><text x="549" y="130" class="lang-pct" text-anchor="end">2.1%</text><circle cx="29" cy="152" r="5" fill="#e34c26" /><text x="42" y="156" class="lang-name">HTML</text><text x="269" y="156" class="lang-pct" text-anchor="end">1.7%</text><circle cx="309" cy="152" r="5" fill="#f1e05a" /><text x="322" y="156" class="lang-name">JavaScript</text><text x="549" y="156" class="lang-pct" text-anchor="end">1.7%</text>
+  <circle cx="29" cy="224" r="4.5" fill="#3178c6" /><text x="41" y="228" class="item-name">TypeScript</text><text x="319" y="228" class="item-muted" text-anchor="end">36.7 MB</text><text x="396" y="228" class="item-pct" text-anchor="end">54.9%</text><circle cx="437" cy="224" r="4.5" fill="#7355dd" /><text x="449" y="228" class="item-name">C#</text><text x="727" y="228" class="item-muted" text-anchor="end">21.9 MB</text><text x="804" y="228" class="item-pct" text-anchor="end">32.8%</text><circle cx="29" cy="246" r="4.5" fill="#dea584" /><text x="41" y="250" class="item-name">Rust</text><text x="319" y="250" class="item-muted" text-anchor="end">2.0 MB</text><text x="396" y="250" class="item-pct" text-anchor="end">3.1%</text><circle cx="437" cy="246" r="4.5" fill="#3572A5" /><text x="449" y="250" class="item-name">Python</text><text x="727" y="250" class="item-muted" text-anchor="end">1.4 MB</text><text x="804" y="250" class="item-pct" text-anchor="end">2.1%</text><circle cx="29" cy="268" r="4.5" fill="#e34c26" /><text x="41" y="272" class="item-name">HTML</text><text x="319" y="272" class="item-muted" text-anchor="end">1.2 MB</text><text x="396" y="272" class="item-pct" text-anchor="end">1.7%</text><circle cx="437" cy="268" r="4.5" fill="#f1e05a" /><text x="449" y="272" class="item-name">JavaScript</text><text x="727" y="272" class="item-muted" text-anchor="end">1.2 MB</text><text x="804" y="272" class="item-pct" text-anchor="end">1.7%</text><circle cx="29" cy="290" r="4.5" fill="#663399" /><text x="41" y="294" class="item-name">CSS</text><text x="319" y="294" class="item-muted" text-anchor="end">980 KB</text><text x="396" y="294" class="item-pct" text-anchor="end">1.4%</text><circle cx="437" cy="290" r="4.5" fill="#00B4AB" /><text x="449" y="294" class="item-name">Dart</text><text x="727" y="294" class="item-muted" text-anchor="end">598 KB</text><text x="804" y="294" class="item-pct" text-anchor="end">0.9%</text><circle cx="29" cy="312" r="4.5" fill="#012456" /><text x="41" y="316" class="item-name">PowerShell</text><text x="319" y="316" class="item-muted" text-anchor="end">327 KB</text><text x="396" y="316" class="item-pct" text-anchor="end">0.5%</text><circle cx="437" cy="312" r="4.5" fill="#b07219" /><text x="449" y="316" class="item-name">Java</text><text x="727" y="316" class="item-muted" text-anchor="end">126 KB</text><text x="804" y="316" class="item-pct" text-anchor="end">0.2%</text>
+
+  <!-- 3. Middle Two-Column Analytics -->
+  <rect x="24" y="342" width="388" height="146" rx="8" fill="#161722" stroke="#292e42" />
+  <text x="38" y="363" class="sec-title">Engineering Stack Composition</text>
+  <text x="38" y="384" class="item-name">Frontend &amp; Web</text><rect x="196" y="375" width="190" height="8" rx="4" fill="#24283b" /><rect x="196" y="375" width="113.7" height="8" rx="4" fill="#38bdf8" /><text x="398" y="384" class="item-pct" text-anchor="end">59.8%</text><text x="38" y="410" class="item-name">Enterprise Backend</text><rect x="196" y="401" width="190" height="8" rx="4" fill="#24283b" /><rect x="196" y="401" width="69.0" height="8" rx="4" fill="#a78bfa" /><text x="398" y="410" class="item-pct" text-anchor="end">36.3%</text><text x="38" y="436" class="item-name">Data &amp; Automation</text><rect x="196" y="427" width="190" height="8" rx="4" fill="#24283b" /><rect x="196" y="427" width="5.4" height="8" rx="4" fill="#34d399" /><text x="398" y="436" class="item-pct" text-anchor="end">2.9%</text><text x="38" y="462" class="item-name">Mobile &amp; Cross-Platform</text><rect x="196" y="453" width="190" height="8" rx="4" fill="#24283b" /><rect x="196" y="453" width="3.0" height="8" rx="4" fill="#fbbf24" /><text x="398" y="462" class="item-pct" text-anchor="end">0.9%</text>
+
+  <rect x="428" y="342" width="388" height="146" rx="8" fill="#161722" stroke="#292e42" />
+  <text x="442" y="363" class="sec-title">Yearly Contribution Timeline (2019–2026)</text>
+  <line x1="442" y1="460" x2="802" y2="460" stroke="#292e42" stroke-width="1" />
+  <rect x="446" y="417.8" width="24" height="42.2" rx="4" fill="#2ac3de" opacity="0.92" /><text x="458" y="412.8" class="bar-val" text-anchor="middle">81</text><text x="458" y="475" class="bar-yr" text-anchor="middle">2019</text><rect x="491" y="386.0" width="24" height="74.0" rx="4" fill="#2ac3de" opacity="0.92" /><text x="503" y="381.0" class="bar-val" text-anchor="middle">142</text><text x="503" y="475" class="bar-yr" text-anchor="middle">2020</text><rect x="536" y="418.3" width="24" height="41.7" rx="4" fill="#2ac3de" opacity="0.92" /><text x="548" y="413.3" class="bar-val" text-anchor="middle">80</text><text x="548" y="475" class="bar-yr" text-anchor="middle">2021</text><rect x="581" y="434.5" width="24" height="25.5" rx="4" fill="#7aa2f7" opacity="0.92" /><text x="593" y="429.5" class="bar-val" text-anchor="middle">49</text><text x="593" y="475" class="bar-yr" text-anchor="middle">2022</text><rect x="626" y="410.5" width="24" height="49.5" rx="4" fill="#2ac3de" opacity="0.92" /><text x="638" y="405.5" class="bar-val" text-anchor="middle">95</text><text x="638" y="475" class="bar-yr" text-anchor="middle">2023</text><rect x="671" y="436.0" width="24" height="24.0" rx="4" fill="#7aa2f7" opacity="0.92" /><text x="683" y="431.0" class="bar-val" text-anchor="middle">46</text><text x="683" y="475" class="bar-yr" text-anchor="middle">2024</text><rect x="716" y="456.0" width="24" height="4.0" rx="4" fill="#7aa2f7" opacity="0.92" /><text x="728" y="451.0" class="bar-val" text-anchor="middle">1</text><text x="728" y="475" class="bar-yr" text-anchor="middle">2025</text><rect x="761" y="456.0" width="24" height="4.0" rx="4" fill="#7aa2f7" opacity="0.92" /><text x="773" y="451.0" class="bar-val" text-anchor="middle">4</text><text x="773" y="475" class="bar-yr" text-anchor="middle">2026</text>
+
+  <!-- 4. Bottom Panel: Repo Mix & Primary Stack -->
+  <rect x="24" y="502" width="792" height="66" rx="8" fill="#161722" stroke="#292e42" />
+  <text x="38" y="522" class="sec-title">Repository Privacy Mix (59% Private · 41% Public)</text>
+  <g clip-path="url(#priv-bar-clip)">
+    <rect x="38" y="538" width="142.1" height="10" fill="#bb9af7" />
+    <rect x="180.1" y="538" width="97.9" height="10" fill="#7aa2f7" />
+  </g>
+  <text x="310" y="522" class="sec-title">Top Primary Languages by Repo Count</text>
+  <rect x="310.0" y="532" width="120.0" height="22" rx="11" fill="#24283b" stroke="#2f3549" /><circle cx="320.0" cy="543" r="3.5" fill="#3178c6" /><text x="329.0" y="547" class="pill-text">TypeScript (15)</text><rect x="438.0" y="532" width="120.0" height="22" rx="11" fill="#24283b" stroke="#2f3549" /><circle cx="448.0" cy="543" r="3.5" fill="#f1e05a" /><text x="457.0" y="547" class="pill-text">JavaScript (12)</text><rect x="566.0" y="532" width="86.0" height="22" rx="11" fill="#24283b" stroke="#2f3549" /><circle cx="576.0" cy="543" r="3.5" fill="#3572A5" /><text x="585.0" y="547" class="pill-text">Python (8)</text><rect x="660.0" y="532" width="72.4" height="22" rx="11" fill="#24283b" stroke="#2f3549" /><circle cx="670.0" cy="543" r="3.5" fill="#b07219" /><text x="679.0" y="547" class="pill-text">Java (5)</text>
+
+  <!-- Footer -->
+  <text x="24" y="590" class="footer">Aggregate metrics only · No confidential or internal repository names exposed</text>
+  <text x="816" y="590" class="footer" text-anchor="end">Followers: 8 · Issues: 2 · PRs: 43</text>
 </svg>
